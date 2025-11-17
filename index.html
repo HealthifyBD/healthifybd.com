@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HealthAware — সচেতনতা &amp; সেবা</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="HealthAware — Simple health awareness site with business module (consultations, ebooks, kits).">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">HealthAware</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#shop" data-i18n="nav_shop">Shop</a>
+        <a href="#blog" data-i18n="nav_blog">Blog</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <button id="langToggle" class="btn-small">বাংলা</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1 data-i18n="hero_title">Stay informed. Stay healthy.</h1>
+        <p data-i18n="hero_sub">Trusted health awareness articles, quick tips, and paid services (consultation, guides).</p>
+        <a href="#services" class="btn-primary" data-i18n="hero_cta">Learn More</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 data-i18n="about_title">About HealthAware</h2>
+        <p data-i18n="about_text">HealthAware is a simple site built to spread reliable health awareness and provide a small business module for paid services and digital goods.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-i18n="services_title">Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="svc_consult">Online Consultation</h3>
+            <p data-i18n="svc_consult_desc">Book 20-minute teleconsultations with certified practitioners.</p>
+            <button class="btn-add" data-product-id="consult" data-i18n="add_to_cart">Add to cart</button>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="svc_ebook">Health eBook</h3>
+            <p data-i18n="svc_ebook_desc">Download concise guides on common illnesses and prevention.</p>
+            <button class="btn-add" data-product-id="ebook" data-i18n="add_to_cart">Add to cart</button>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="svc_kit">Wellness Kit</h3>
+            <p data-i18n="svc_kit_desc">A physical kit (sample) with masks, sanitizer, and leaflets — local pickup/delivery.</p>
+            <button class="btn-add" data-product-id="kit" data-i18n="add_to_cart">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section">
+      <div class="container">
+        <h2 data-i18n="shop_title">Shop / Business Module</h2>
+        <div id="products" class="products-grid"></div>
+
+        <div class="cart" id="cart">
+          <h3 data-i18n="cart_title">Cart</h3>
+          <ul id="cartItems"></ul>
+          <div class="cart-total">
+            <strong data-i18n="total">Total:</strong> <span id="cartTotal">৳0</span>
+          </div>
+          <button id="checkoutBtn" class="btn-primary" data-i18n="checkout">Checkout</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section">
+      <div class="container">
+        <h2 data-i18n="blog_title">Blog</h2>
+        <article class="post">
+          <h3>Recognising Early Signs of Pneumonia</h3>
+          <p>Short example post — fever, cough, fast breathing; seek care early for children under 5.</p>
+          <a href="#" class="read-more">Read more</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 data-i18n="contact_title">Contact</h2>
+        <p data-i18n="contact_text">Want to collaborate or buy services? Email us or send a message below.</p>
+        <form id="contactForm">
+          <label data-i18n="label_name">Name</label>
+          <input type="text" id="name" required>
+          <label data-i18n="label_email">Email</label>
+          <input type="email" id="email" required>
+          <label data-i18n="label_message">Message</label>
+          <textarea id="message" rows="4" required></textarea>
+          <button type="submit" class="btn-primary" data-i18n="send_message">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> HealthAware — Built with care.</p>
+      <p><small data-i18n="footer_note">This is a demo site. Replace content with real resources before publishing.</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "consult",
+    "title": "20-min Consultation",
+    "price": 500,
+    "type": "service"
+  },
+  {
+    "id": "ebook",
+    "title": "Health eBook (PDF)",
+    "price": 200,
+    "type": "digital"
+  },
+  {
+    "id": "kit",
+    "title": "Wellness Kit",
+    "price": 800,
+    "type": "physical"
+  }
+]
